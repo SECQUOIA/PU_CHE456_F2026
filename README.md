@@ -20,7 +20,7 @@ needed. To run locally instead:
 pip install numpy scipy matplotlib control pandas
 ```
 
-(`pandas` is only needed by the TCLab capstone in PSO 11, which reads the
+(`pandas` is only needed by the TCLab laboratory in PSO 11, which reads the
 committed CSV files — no hardware required.)
 
 ## How the files are named
@@ -42,17 +42,17 @@ PSO<N>/PSO<N>_opt_<Topic>.ipynb      optional — extra practice, never assumed 
 |-----|------|---------------|-------|
 | 1 | 2 | 8/31 + 9/1 | Python setup and essentials |
 | 2 | 3–4 | T sections **9/8**, M sections **9/14** | Simulating process models (ODEs) |
-| 3 | 5 | 9/21 + 9/22 | Transfer functions in Python |
+| 3 | 5 | 9/21 + 9/22 | Transfer functions |
 | 4 | 6 | 9/28 + 9/29 | Linearization and deviation variables |
-| 5 | 7 | 10/5 + 10/6 | **Exam 1 review** (no notebook — TA-led) |
+| 5 | 7 | 10/5 + 10/6 | First- and second-order responses |
 | — | 8 | — | Fall break, no PSO |
-| 6 | 9 | 10/19 + 10/20 | First/second-order responses and identification |
-| 7 | 10 | 10/26 + 10/27 | Zeros, time delays, model reduction |
+| 6 | 9 | 10/19 + 10/20 | Model identification |
+| 7 | 10 | 10/26 + 10/27 | Complex-system dynamics |
 | 8 | 11 | 11/2 + 11/3 | Bode plots and frequency response |
-| 9 | 12 | 11/9 + 11/10 | Closed loop, stability, PID intro |
-| 10 | 13 | 11/16 + 11/17 | **Exam 2 review** (no notebook — TA-led) |
+| 9 | 12 | 11/9 + 11/10 | PID and closed-loop stability |
+| 10 | 13 | 11/16 + 11/17 | Ziegler–Nichols tuning |
 | — | 14 | — | Thanksgiving week, no PSO |
-| 11 | 15 | 11/30 + 12/1 | Ziegler–Nichols tuning + TCLab capstone |
+| 11 | 15 | 11/30 + 12/1 | TCLab controller laboratory |
 | 12 | 16 | 12/7 + 12/8 | **Final exam review** (TA-led; optional self-study notebook) |
 
 **PSO 2 is one session delivered in two different weeks, not a two-part
@@ -61,9 +61,9 @@ sections cannot meet in week 4 (Industrial Roundtable), so T sections take
 PSO 2 on 9/8 and M sections take it on 9/14. Both cover the whole notebook;
 no student attends twice.
 
-The review sessions (PSO 5, 10, 12) have no notebooks here: the TA works
-exam-style problems, and the Friday assignment for those weeks is a
-practice-problem set posted on Brightspace.
+Midterm reviews take place during the regular lectures. PSO 12 is the only
+dedicated review session: the TA works final-exam-style problems and then
+holds open Q&A.
 
 ## Questions and announcements
 

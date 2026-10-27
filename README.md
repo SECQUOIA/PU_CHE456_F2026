@@ -61,7 +61,7 @@ sections cannot meet in week 4 (Industrial Roundtable), so T sections take
 PSO 2 on 9/8 and M sections take it on 9/14. Both cover the whole notebook;
 no student attends twice.
 
-Midterm reviews take place during the regular lectures. PSO 12 is the only
+Exam reviews take place during the regular lectures. PSO 12 is the only
 dedicated review session: the TA works final-exam-style problems and then
 holds open Q&A.
 
@@ -76,3 +76,12 @@ lines must start with `CHE456` (no space)**.
 © 2026 Prof. David E. Bernal Neira, Purdue University. These materials are
 provided for the personal use of CHE 456 students. Please do not redistribute
 them or repost them to other websites or repositories.
+
+## Reading model notation
+
+An overbar marks a fixed reference steady state. A prime marks a deviation:
+$y'(t)=y(t)-\bar y$. Write derivatives as fractions, such as
+$\frac{dy'}{dt}$; a prime is not differentiation. Zero initial deviation requires
+starting at the chosen reference. A final deviation $y'(\infty)$ must be added
+to $\bar y$ to obtain a physical final value. Each notebook explains whether its
+arrays and plots contain physical values or deviations; follow that declaration.

@@ -37,7 +37,7 @@ PSO<N>/PSO<N>_opt_<Topic>.ipynb      optional — extra practice, never assumed 
 |---|---|
 | `Exercise k` | core, worked during the session |
 | `Individual exercise` | the deliverable you submit for that session's assignment |
-| `Optional` | extra practice; not covered in session, not submitted |
+| `Optional` | extra practice; not covered in session, not submitted (exception: PSO 12's `PSO12_opt_CascadeAndSmithPredictor.ipynb` carries an optional replacement exercise described below) |
 
 ## Session schedule
 
@@ -56,7 +56,7 @@ PSO<N>/PSO<N>_opt_<Topic>.ipynb      optional — extra practice, never assumed 
 | 10 | 13 | 11/16 + 11/17 | PSO 9 questions, then TCLab recorded P/PI/PID comparison; due 11/20 |
 | — | 14 | — | Thanksgiving week, no PSO |
 | 11 | 15 | 11/30 + 12/1 | Ziegler–Nichols tuning; due 12/4 |
-| 12 | 16 | 12/7 + 12/8 | **Final exam review** (TA-led; optional self-study notebook) |
+| 12 | 16 | Wed **12/9**, 5:30–8:00 pm (FRNY G140) | **Combined TA final review** (regular M/T PSOs canceled); optional assignment due 12/11 (6:00 pm) |
 
 **PSO 2 is one session delivered in two different weeks, not a two-part
 session.** Monday sections cannot meet in week 3 (Labor Day) and Tuesday
@@ -89,10 +89,10 @@ Their PID practice is relevant to **Exam 2 on November 19**: complete it and bri
 questions before the exam even though the deadline is Friday.
 
 Neither session requires completed HW6. Use the independent Exam 2 practice
-packet and complete worked solutions scheduled for November 13 to prepare before
+packet and complete worked solutions scheduled for November 12 to prepare before
 the November 17 review and November 19 exam. HW6 may provide extra in-progress
-practice; its deadline is November 24 at 10:00 pm and its worked key follows
-November 25 after the deadline. These homework changes do not move PSO deadlines.
+practice; its deadline is November 17 at 10:00 pm and its worked key follows
+November 17 after the 10:00 pm cutoff. These homework changes do not move PSO deadlines.
 
 **PSO 11 — November 30–December 1.** Practise Ziegler–Nichols ultimate-cycle and
 reaction-curve tuning after the November 19 and 24 lectures. Submit both core
@@ -102,11 +102,14 @@ details. The TCLab comparison is now PSO 10 and tuning is now PSO 11; use the
 matching notebook names when submitting.
 
 Exam reviews take place during the regular lectures; the Exam 2 review is
-Tuesday November 17. PSO 12 is the dedicated final review: the TA works
-final-exam-style problems on material taught through
-December 3, including the combined advanced-control and multivariable lecture,
-and then holds open Q&A. It is ungraded, with no submission or participation
-credit. December 10 remains the lecture final review.
+Tuesday November 17, and the final exam review is Thursday December 10. Regular
+Monday/Tuesday PSO 12 meetings on December 7–8 are canceled, and the TAs are
+holding a combined final review session on **Wednesday December 9, from 5:30 to
+8:00 pm in FRNY G140**. Submitting the optional Part 3 Individual Exercise in
+`PSO12/PSO12_opt_CascadeAndSmithPredictor.ipynb` by **Friday December 11 at
+6:00 pm** replaces your worst PSO assignment score if higher (and never lowers
+your PSO score) toward your PSO extra credit (up to 10 course points), with no
+attendance bonus for PSO 12.
 
 ## Questions and announcements
 
